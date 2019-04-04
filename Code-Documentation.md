@@ -1,15 +1,16 @@
-# Documentation Missing
+# Documentation State
 
-***
+Overall the files are fairly well documented, although it is missing any higher level overview of the project structure
 
-## UtilityFunctions.vb
+## Function Headers
+### UtilityFunctions.vb
 * AddExplosion()
 * AddSplash()
 * AddAnimation()
 * UpdateAnimations()
 * DrawAnimations()
-***
-## GameResources.vb
+
+### GameResources.vb
 * LoadFonts()
 * LoadImages()
 * LoadSounds()
@@ -29,4 +30,3 @@
 * FreeSounds()
 * FreeMusic()
 * FreeResources()
-***
